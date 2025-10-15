@@ -18,3 +18,4 @@ the @mcp.tool decorators benefit AI interactions by standardizing how AI models 
 #How would you secure the MCP server for production use (e.g., adding authentication)?
 1. Authentication and Authorization
 2. Input Validation and Security
+
