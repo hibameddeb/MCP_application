@@ -1,0 +1,49 @@
+{
+  "dxt_version": "0.1",
+  "name": "product-catalog",
+  "version": "0.0.1",
+  "description": "",
+  "long_description": "Product Catalog API: A simple API for managinga product catalog",
+  "author": {
+    "name": "Speakeasy"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "./bin/mcp-server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/mcp-server.js",
+        "start",
+        "--server-url",
+        "${user_config.server_url}"
+      ]
+    }
+  },
+  "display_name": "Product Catalog",
+  "tools": [
+    {
+      "name": "list-products-products-get",
+      "description": "List Products\n\nRetrieve a list of all products in the catalog."
+    },
+    {
+      "name": "get-product-products-product-id-get",
+      "description": "Get Product\n\nRetrieve a specific product by its ID."
+    }
+  ],
+  "prompts": [],
+  "keywords": [
+      "product",
+      "catalog",
+      "api",
+      "simple"
+    ],
+  "user_config": {
+      "server_url": {
+        "type": "string",
+        "title": "Server URL",
+        "description": "The URL of the server to connect to",
+        "required": true
+      }
+    }
+}

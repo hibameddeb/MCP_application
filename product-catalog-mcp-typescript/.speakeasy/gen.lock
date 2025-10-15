@@ -1,0 +1,80 @@
+lockVersion: 2.0.0
+id: c1fdded9-b6a2-428c-8e53-fa4f7e71c896
+management:
+  docChecksum: 948b1136d8c9798340cee30a81971bd7
+  docVersion: 0.1.0
+  speakeasyVersion: 1.636.3
+  generationVersion: 2.723.11
+  releaseVersion: 0.0.1
+  configChecksum: 9169c9a0a535cb352b93f9aef0296a4d
+features:
+  mcp-typescript:
+    additionalDependencies: 0.1.0
+    core: 0.6.0
+    defaultEnabledRetries: 0.1.0
+    globalSecurityCallbacks: 0.0.0
+    globalServerURLs: 0.1.0
+    responseFormat: 0.1.0
+    retries: 0.1.0
+    sdkHooks: 0.2.0
+    unions: 0.2.0
+generatedFiles:
+  - .dxtignore
+  - .gitattributes
+  - .npmignore
+  - eslint.config.mjs
+  - manifest.json
+  - package.json
+  - src/core.ts
+  - src/funcs/getProductProductsProductIdGet.ts
+  - src/funcs/listProductsProductsGet.ts
+  - src/hooks/hooks.ts
+  - src/hooks/types.ts
+  - src/lib/base64.ts
+  - src/lib/config.ts
+  - src/lib/dlv.ts
+  - src/lib/encodings.ts
+  - src/lib/env.ts
+  - src/lib/files.ts
+  - src/lib/http.ts
+  - src/lib/is-plain-object.ts
+  - src/lib/logger.ts
+  - src/lib/matchers.ts
+  - src/lib/primitives.ts
+  - src/lib/result.ts
+  - src/lib/retries.ts
+  - src/lib/schemas.ts
+  - src/lib/sdks.ts
+  - src/lib/security.ts
+  - src/lib/url.ts
+  - src/mcp-server/build.mts
+  - src/mcp-server/cli.ts
+  - src/mcp-server/cli/start/command.ts
+  - src/mcp-server/cli/start/impl.ts
+  - src/mcp-server/console-logger.ts
+  - src/mcp-server/extensions.ts
+  - src/mcp-server/mcp-server.ts
+  - src/mcp-server/prompts.ts
+  - src/mcp-server/resources.ts
+  - src/mcp-server/scopes.ts
+  - src/mcp-server/server.ts
+  - src/mcp-server/shared.ts
+  - src/mcp-server/tools.ts
+  - src/mcp-server/tools/getProductProductsProductIdGet.ts
+  - src/mcp-server/tools/listProductsProductsGet.ts
+  - src/models/errors/apierror.ts
+  - src/models/errors/httpclienterrors.ts
+  - src/models/errors/sdkvalidationerror.ts
+  - src/models/getproductproductsproductidgetop.ts
+  - src/models/httpvalidationerror.ts
+  - src/models/listproductsproductsgetop.ts
+  - src/models/product.ts
+  - src/models/validationerror.ts
+  - src/types/async.ts
+  - src/types/blobs.ts
+  - src/types/enums.ts
+  - src/types/fp.ts
+  - src/types/rfcdate.ts
+  - src/types/streams.ts
+  - tsconfig.json
+examplesVersion: 1.0.2

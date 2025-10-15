@@ -1,0 +1,13 @@
+workflowVersion: 1.0.0
+speakeasyVersion: latest
+sources:
+    Product Catalog API:
+        inputs:
+            - location: ..\openapi.json
+        output: .speakeasy/out.openapi.yaml
+        registry:
+            location: registry.speakeasyapi.dev/product-catalog/hiba/product-catalog-api
+targets:
+    product-catalog:
+        target: mcp-typescript
+        source: Product Catalog API

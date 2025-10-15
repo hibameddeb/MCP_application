@@ -1,0 +1,20 @@
+#How does Pydantic ensure data validation in the API responses?
+Pydantic ensures data validation by using the annotations and the model schemas
+
+#What happens if you send an invalid product_id (e.g., a string instead of an integer)?
+422 Unprocessable Entity error (if it's string with alp or symb but if it's string of number fastapi will convert it )
+
+#How could you extend this API to include a POST /products endpoint for adding new products?
+creating a function that add a product after khnowing the lastest id 
+
+
+#How does FastMCP use your FastAPI app’s OpenAPI schema to create tools?
+FastMCP leverages FastAPI application's OpenAPI schema to automatically generate Model Context Protocol (MCP) tools, enabling Large Language Models (LLMs) to interact with  API
+
+#What benefits do the @mcp.tool decorators provide for AI interactions?
+the @mcp.tool decorators benefit AI interactions by standardizing how AI models access and use external tools and data
+
+
+#How would you secure the MCP server for production use (e.g., adding authentication)?
+1. Authentication and Authorization
+2. Input Validation and Security

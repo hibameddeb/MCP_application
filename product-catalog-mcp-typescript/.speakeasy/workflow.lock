@@ -1,0 +1,29 @@
+speakeasyVersion: 1.636.3
+sources:
+    Product Catalog API:
+        sourceNamespace: product-catalog-api
+        sourceRevisionDigest: sha256:a2446f776e288d18014da208ebb0515f2882337a5f4f218c0305425cfcf19c59
+        sourceBlobDigest: sha256:011d3b7e924b3ee8cc341509b10aee03af2e55f10408e6541250bdbdd8258c33
+        tags:
+            - latest
+            - 0.1.0
+targets:
+    product-catalog:
+        source: Product Catalog API
+        sourceNamespace: product-catalog-api
+        sourceRevisionDigest: sha256:a2446f776e288d18014da208ebb0515f2882337a5f4f218c0305425cfcf19c59
+        sourceBlobDigest: sha256:011d3b7e924b3ee8cc341509b10aee03af2e55f10408e6541250bdbdd8258c33
+workflow:
+    workflowVersion: 1.0.0
+    speakeasyVersion: latest
+    sources:
+        Product Catalog API:
+            inputs:
+                - location: ..\openapi.json
+            output: .speakeasy/out.openapi.yaml
+            registry:
+                location: registry.speakeasyapi.dev/product-catalog/hiba/product-catalog-api
+    targets:
+        product-catalog:
+            target: mcp-typescript
+            source: Product Catalog API
